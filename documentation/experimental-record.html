@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The experimental record · Historical Libraries Research Portal</title>
+<meta name="description" content="The principal trials, failures and incidents behind the Historical Libraries methods, with what was tested, what happened and what the evidence is; with the supplementary documentation formerly on the methodology page.">
+<link rel="canonical" href="https://mdcollier.github.io/historical-libraries-research/documentation/experimental-record.html">
+<link rel="stylesheet" href="../assets/css/portal.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="ph">
+  <div class="wrap">
+    <a class="ph-brand" href="../index.html"><span class="ph-name">Historical Libraries Research Portal</span><span class="ph-tag">Historical sources and research documentation · early modern philosophy and the Enlightenment</span></a>
+    <nav class="ph-nav" aria-label="Main">
+      <ul>
+        <li><a href="../index.html">Portal</a></li>
+        <li><a href="../hume-la-fleche/index.html">Hume and <span lang="fr">La Flèche</span></a></li>
+        <li><a href="../founders/index.html">Libraries of the Founders</a></li>
+        <li><a href="../sources/index.html">Sources</a></li>
+        <li><a href="../research/index.html">Philosophical research</a></li>
+        <li><a href="../documentation/index.html" aria-current="page">Documentation</a></li>
+        <li><a href="../about/index.html">About and citation</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <p class="crumbs"><a href="../index.html">Portal</a> → <a href="../documentation/index.html">Documentation</a> → The experimental record</p>
+  <h1>The experimental record</h1>
+  <p class="moved" id="moved">This record was first published on the Historical Libraries website (<code>methodology/record.html</code>, November and December 2026). It is reproduced here unchanged; only its navigation and its links back to the methodology page differ. <a href="#clarifications">Clarifications added later</a> are listed separately at the end and do not alter the record.</p>
+  <p class="lead">The methods described on the <a href="https://mdcollier.github.io/historical-libraries/methodology/index.html">methodology page</a> were shaped by experiments, many of which failed or came out negative. This page lists the principal ones, so that readers can see the record the lessons rest on. It is a selection, not a complete log: the existing project site lists 78 studies, and further internal trials are not shown here. Each row states what the evidence is and how far it has been checked.</p>
+  <p class="measure">Fuller accounts of the earlier experiments are on the existing project site: <a href="https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/method/index.html">how the pages were made</a>, the <a href="https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/studies/index.html">list of studies and their outcomes</a>, and the <a href="https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/corrections/index.html">corrections and withdrawals</a>.</p>
+  <p class="measure">The charts, figures, and evidence notes formerly on the methodology page follow the table, under <a href="#supplement">Supplementary documentation from the methodology page</a>.</p>
+
+  <div class="table-scroll stackable" tabindex="0" role="region" aria-labelledby="tcap-record">
+  <table>
+    <caption id="tcap-record">Principal experiments, failures and incidents, 2026 (a selection)</caption>
+    <thead><tr><th scope="col">Experiment</th><th scope="col">What was tested</th><th scope="col">What happened</th><th scope="col">Evidence and its limits</th></tr></thead>
+    <tbody>
+      <tr><th scope="row" data-label="Experiment">Fixed-length candidate list</th><td data-label="What was tested">Whether the fifty most similar passage pairs capture a book's points of contact with Hume.</td><td data-label="What happened">A well-known locus (personal identity) with the highest similarity in the corpus was absent from the fifty and appeared only when the list was extended to one hundred. A wider-net layer was added.</td><td data-label="Evidence and its limits">The instrument's records, for one book.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Trace of fifteen known pairs</th><td data-label="What was tested">Where in the machinery known pairs are lost.</td><td data-label="What happened">All fifteen survived the early stages and all were lost at a pruning stage. Later, one was excluded by close reading and ten were judged not real cases by model adjudication.</td><td data-label="Evidence and its limits">A diagnostic of the machinery, not a measure of recall.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Search for suppressed strong pairs</th><td data-label="What was tested">Whether strong pairs were being hidden by the output caps.</td><td data-label="What happened">No pair reached the range of the one known suppressed case; control pairs scored as high as candidates. Negative and cautionary.</td><td data-label="Evidence and its limits">Limited to the processed <cite lang="fr">Recherche</cite> and <cite lang="fr">Éclaircissements</cite> material.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Reliability of scores on French texts</th><td data-label="What was tested">Whether a passing score selects real relations.</td><td data-label="What happened">A panel of three models retained 5 of 18 passing pairs, none of 8 filtered pairs and none of 12 borderline pairs. The score was kept as a negative filter and for ordering a queue.</td><td data-label="Evidence and its limits">Three models judging 18 pairs; not ground truth; a provisional rule.</td></tr>
+      <tr><th scope="row" data-label="Experiment">The register gap between two French authors</th><td data-label="What was tested">Whether one author's distance from Hume was a fault of the model.</td><td data-label="What happened">Concluded to be a property of the texts: removing editorial apparatus made the profile worse, not better.
+
+      A later audit found damaged accents in part of the input; whether the gap survives clean input has not been established.
+
+      </td><td data-label="Evidence and its limits">Four doctrine-matched triplets.</td></tr>
+      <tr><th scope="row" data-label="Experiment">A second embedding model</th><td data-label="What was tested">Whether a second model could replace the first for French retrieval.</td><td data-label="What happened">It recovered 8 of 27 reference cases and reduced negatives by 61.8 per cent. The reference set had been shaped by the first model, so the comparison was circular. Kept only as an auxiliary lens.</td><td data-label="Evidence and its limits">A circular evaluation; no independent reference.</td></tr>
+      <tr><th scope="row" data-label="Experiment">A very small model as a screening gate</th><td data-label="What was tested">Whether a small model could screen candidates before reading.</td><td data-label="What happened">It dropped 11 of 18 reference cases and kept 38.9 per cent where 90 per cent was required, though it suppressed 44 of 45 negatives.</td><td data-label="Evidence and its limits">A reasoning review found consistent over-strictness, not noise.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Hosted open models as readers</th><td data-label="What was tested">Whether three hosted models could read French passages to the project's standard.</td><td data-label="What happened">None met the floor. A follow-up design is blocked for want of an independent bilingual reference.</td><td data-label="Evidence and its limits">No conclusion either way about the models' French.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Two-model primary review</th><td data-label="What was tested">Whether a pair of models could replace a single frontier reviewer.</td><td data-label="What happened">No pair qualified. One model escalated all 12 cases in the first phase.</td><td data-label="Evidence and its limits">A qualification series on a small case bank.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Repair of the lexical channel</th><td data-label="What was tested">Whether a repaired keyword channel reduces "magnet" passages that attract everything.</td><td data-label="What happened">The magnets' share of the top fifty fell from 0.58 to 0.50 and 0.48. Not completed: the blinded review packet has not been read.</td><td data-label="Evidence and its limits">8 evaluable positives; the blinding holds only for a reader without repository access.</td></tr>
+      <tr><th scope="row" data-label="Experiment">A cross-language test line</th><td data-label="What was tested">Whether French and English versions of one author could calibrate cross-language retrieval.</td><td data-label="What happened">Stopped. An independent review found it broke a rule for handling texts, and even repaired it would have yielded about two high-confidence anchors.</td><td data-label="Evidence and its limits">Closed without a result.</td></tr>
+      <tr><th scope="row" data-label="Experiment">An unauthorized re-run</th><td data-label="What was tested">(An incident.)</td><td data-label="What happened">A copy of a test script, when imported, re-ran an evaluation: thirty unauthorized model calls, and a sealed response file overwritten with eight of thirty response texts lost.</td><td data-label="Evidence and its limits">Recorded verdicts and counts were unaffected.</td></tr>
+    </tbody>
+    <tbody>
+
+      <tr><th scope="row" data-label="Experiment">Keyword routing</th><td data-label="What was tested">Whether simple French keyword queries, written for a stated question, find the right passages.</td><td data-label="What happened">For one author they routed a reader to known passages better than browsing by chapter. Losses came later, in merging the results of several queries and in budgeting the reading. Adopted as a provisional router; a cleaned embedding model gave mixed results and remains optional.</td><td data-label="Evidence and its limits">Works and passages the project already knew; says nothing about unformulated relations.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Text-encoding audit</th><td data-label="What was tested">Whether prepared French texts were intact.</td><td data-label="What happened">A character-encoding defect had gone unnoticed for months in the input to one model. Earlier claims resting on that input were qualified, not refuted, and not re-run.</td><td data-label="Evidence and its limits">An audit of the project's own files.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Whole-volume reading by an agent</th><td data-label="What was tested">Whether an agent reading a whole volume finds structure that ranking misses.</td><td data-label="What happened">It found a region of argument about testimony. Cost: about 1.7 million tokens for one volume.</td><td data-label="Evidence and its limits">One volume; findings checked and criticised by other models.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Metadata probe and harvest</th><td data-label="What was tested">How far public library catalogues can identify the library's editions and copies.</td><td data-label="What happened">Internet Archive searched for 2,470 of 2,490 entries, the BnF catalogue for 1,664, the Bavarian union catalogue for 310. 673 entries have a candidate copy of the same year at the Internet Archive or the Bavarian State Library. Several services refused automated clients; the refusals were recorded, not worked around.</td><td data-label="Evidence and its limits">Automated matches; a candidate is not an identification.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Edition matching</th><td data-label="What was tested">Whether automated matches are the catalogued edition.</td><td data-label="What happened">Of 23 high-confidence matches from an earlier survey, 20 agreed with the catalogue record in place, year and printer on reading the title page. In a 31-work pilot, 26 copies agreed in place, year and printer, 4 in year only, and 1 was a different work.</td><td data-label="Evidence and its limits">Title pages read by AI from page images.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Describing books from their apparatus</th><td data-label="What was tested">What a book's title page, table, index and preface say about it.</td><td data-label="What happened">31 works opened, 29 described. 16 had a printed table, 16 an index, 12 both, 11 neither. Repository page labels added little. Cost: about 79,000 tokens a work.</td><td data-label="Evidence and its limits">AI readings; not checked by a person.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Cheaper descriptions</th><td data-label="What was tested">Which single input describes a book best.</td><td data-label="What happened">Average agreement (0–4) with the fuller description: catalogue record 2.3; transcription windows 2.4; index 2.7; table 3.2; table and index 3.5. A script found about two thirds of the table headings in machine transcriptions.</td><td data-label="Evidence and its limits">One AI judge, which knew the input; AI-written references; agreement, not accuracy. The cost of capturing tables is unmeasured.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Inventory of Hume's references</th><td data-label="What was tested">What Hume's texts name, allude to and use.</td><td data-label="What happened">3,642 entries in five kinds. In a first pass over the <cite>Treatise</cite> and <cite>Abstract</cite>, 276 of 631 references were unnamed allusions.</td><td data-label="Evidence and its limits">One AI pass, no second reader. The first pass was frozen before source-identifying scholarship was acquired.</td></tr>
+      <tr><th scope="row" data-label="Experiment">A logic course in its own terms</th><td data-label="What was tested">Whether a reconstruction made before comparison holds up on the page.</td><td data-label="What happened">72 passages checked on 29 page images: 38 of 41 quotations exact, 3 minor variants, none wrong; 37 of 68 paraphrases faithful, 31 incomplete, none mistaken.</td><td data-label="Evidence and its limits">One reconstruction; one AI check; not verified by a person.</td></tr>
+
+
+
+      <tr><th scope="row" data-label="Experiment">Search inside digitized volumes</th><td data-label="What was tested">(An incident.)</td><td data-label="What happened">Automated searches inside digitized volumes went further than had been authorized. Recorded; the rule was restated: the reply to a search is source text, and each printing is a separate copy to be cleared.</td><td data-label="Evidence and its limits">The project's incident record.</td></tr>
+
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="supplement">Supplementary documentation from the methodology page</h2>
+  <p class="measure">Until December 2026 the methodology page carried the charts, figures, and evidence notes below. When that page was condensed into an overview, they were moved here unchanged in substance, with short connecting notes added (including the correspondence between the five questions of epistemic justification and the seven evidential dimensions), so that every result remains available with its qualifications. The table above is not altered; where it already records a result, the entry below adds the fuller account that the methodology page gave.</p>
+
+  <h3 id="evidence-dimensions">Evidence notes and the seven evidential dimensions</h3>
+  <p class="measure">Each result below ends with a short evidence note: what the result rests on (an automated match, a model's reading, an AI check of a page image, a judgment by a model or by a person) and how far it has been checked. The examples come from Hume and <span lang="fr">La Flèche</span>, where the methods were developed.</p>
+  <p class="measure">The methodology distinguishes seven evidential dimensions, so that evidence of one kind is never taken for evidence of another: a verified quotation, for instance, says nothing about access, and a striking parallel says nothing about influence.</p>
+  <dl class="terms dims">
+    <div><dt>Bibliographic evidence</dt><dd>What a catalogue record or title page shows about a book, its edition, and its copy.</dd></div>
+    <div><dt>Textual verification</dt><dd>Whether a quotation or transcription matches the printed page.</dd></div>
+    <div><dt>Philosophical interpretation</dt><dd>What an argument says, and how it stands to an argument of Hume's.</dd></div>
+    <div><dt>Historical access</dt><dd>Whether a thinker could have consulted a particular book at a particular time.</dd></div>
+    <div><dt>Influence</dt><dd>Whether a book shaped a thinker's ideas, established by evidence of access and use.</dd></div>
+    <div><dt>Originality</dt><dd>Whether a relationship has already been identified in the scholarship.</dd></div>
+    <div><dt>Scholarly verification</dt><dd>Confirmation of a reading or a claim by a qualified human specialist.</dd></div>
+  </dl>
+  <p class="measure">The five questions of epistemic justification on the methodology page correspond to these dimensions as follows.</p>
+  <dl class="terms framework">
+    <div><dt>Source identification</dt><dd>Has the appropriate historical source been identified?<span class="dim"><b>Bibliographic evidence.</b></span></dd></div>
+    <div><dt>Textual reliability</dt><dd>Does the transcription accurately represent the historical text?<span class="dim"><b>Textual verification.</b></span></dd></div>
+    <div><dt>Interpretive adequacy</dt><dd>Does the analysis faithfully represent the author's philosophical position and arguments?<span class="dim"><b>Philosophical interpretation:</b> what an argument says.</span></dd></div>
+    <div><dt>Comparative adequacy</dt><dd>Has the intellectual relationship between the works been accurately characterized?<span class="dim"><b>Philosophical interpretation</b>, applied to the relationship: how an argument stands to an argument of Hume's.</span></dd></div>
+    <div><dt>Historical justification</dt><dd>What conclusions about historical relationships does the evidence warrant?<span class="dim"><b>Historical access</b> and <b>influence</b>.</span></dd></div>
+  </dl>
+  <p class="measure">Two dimensions run across the five questions. Originality is a question of evaluation, treated on the methodology page under <a href="https://mdcollier.github.io/historical-libraries/methodology/index.html#new-or-known">Originality and prior scholarship</a>. Scholarly verification can bear on any of the five. Each check is reported as what it is: an AI check of a page image is recorded as such, distinct from human verification.</p>
+
+  <h3 id="supplement-discovery">Discovery</h3>
+
+  <p class="measure">Named references provide a narrower point of entry than might be expected. In a first pass over the <cite>Treatise</cite> and the <cite>Abstract</cite>, 276 of 631 references were unnamed allusions of the kind "some philosophers say". Hume's examples, his technical terms and the schools he mentions offer many more points of departure; an inventory of all five kinds now holds 3,642 entries.</p>
+  <p class="evidence"><b>Evidence:</b> one AI pass over Hume's texts; not yet checked by a second reader.</p>
+
+  <p class="measure">Ranking by computational similarity, the method of the project's first instrument, surfaces a great deal, and testing it showed what it can conceal. A well-known locus, Hume's discussion of personal identity, had the highest similarity in the corpus, yet it was absent from the first fifty pairs and appeared only when the list was extended to one hundred. A trace of fifteen test pairs found that all fifteen survived the early stages and all were lost at a later pruning stage; most of the fifteen were afterwards judged not to be real cases.</p>
+  <p class="evidence"><b>Evidence:</b> the instrument's own records. The judgment that most of the fifteen were not real cases came from one close reading and from model adjudication delegated by the principal investigator.</p>
+
+  <p class="measure">An AI agent instructed to read a whole volume with a question in mind can recognize structure that ranking does not reveal. In one case it identified a region of argument about testimony, at a cost on the order of 1.7 million tokens (the units of text a model reads and writes) for one volume. Its findings were then treated as leads for verification and criticism.</p>
+  <p class="evidence"><b>Evidence:</b> one model's reading of one volume, followed by checks and criticism by other models.</p>
+
+
+  <h3 id="supplement-representation">Representation: bibliographic identity</h3>
+  <p class="measure">Seven identities are kept distinct.</p>
+  <ol class="chain" aria-label="Seven identities kept distinct">
+    <li><b>Catalogue entry</b>a line in the 1776–77 catalogue</li>
+    <li><b>Author</b>as the catalogue names them</li>
+    <li><b>Work</b>the text in any form</li>
+    <li><b>Edition</b>a particular printing</li>
+    <li><b>Volume</b>one tome of it</li>
+    <li><b>Physical copy</b>the library's own, now mostly lost</li>
+    <li><b>Digital copy</b>a scan of some other copy</li>
+  </ol>
+
+  <p class="measure">Reading title pages puts automated matches to the test. Of 23 automated matches rated high-confidence in an earlier survey, 20 agreed with the catalogue record in place, year and printer when their title pages were read. Agreement on the title page is strong evidence of the same edition, though not proof: issues and states of one edition can differ. In a pilot of 31 works, 26 copies agreed with the catalogue record in place, year and printer, 4 in year only, and 1 was a different work altogether.</p>
+  <p class="evidence"><b>Evidence:</b> title pages read by an AI system from page images; not yet checked by a person.</p>
+
+
+  <h3 id="supplement-strategy">Adaptive strategy: three levels of investigation</h3>
+
+  <p class="measure">The work to date has used three levels of investigation. They are complementary strategies rather than a fixed sequence through which every work must pass: a broad survey can cover a whole catalogue, while description and depth are reserved for works where the evidence warrants them.</p>
+  <div class="tiers" role="list" aria-label="Three levels of effort">
+    <div class="tier" role="listitem"><p class="k">Breadth</p><p class="n">2,470</p><p>catalogue records searched by script in a public digital repository. A candidate copy of the same year was found for 673 records, at the Internet Archive or the Bavarian State Library; a candidate copy is not yet an identified edition. Cost: machine time only, from seconds to a few minutes a record.</p></div>
+    <div class="tier" role="listitem"><p class="k">Description</p><p class="n">31</p><p>works opened, of which 29 were described from what each offered: title page, table, index, preface. Cost of the full protocol: about 79,000 tokens a work. The cost of capturing a table alone has not yet been measured.</p></div>
+    <div class="tier" role="listitem"><p class="k">Depth</p><p class="n">7</p><p>school logic courses read in part on one question; one course reconstructed whole (about 380,000 tokens). One volume read whole by an agent: about 1.7 million tokens.</p></div>
+  </div>
+  <p class="evidence"><b>Evidence:</b> project logs of November 2026. Token counts are approximate and measure computational effort, not research productivity or environmental sustainability.</p>
+
+
+  <h3 id="supplement-reliability">Epistemic reliability: transcriptions, quotations, and paraphrases</h3>
+  <p class="measure">Machine transcription of early printing reads the long s as f and mangles abbreviations, so searches must include the misread spellings.</p>
+
+  <p class="measure">A character-encoding defect in prepared French texts went unnoticed for months in the input to one model. Page images showed a paragraph file merging and splitting printed paragraphs and reading marginal notes into the text. An apparent misquotation turned out to be a transcription error.</p>
+
+
+  <p class="measure"><strong>Textual correspondence and interpretive adequacy.</strong> Whether a quotation matches the page and whether a summary represents an author's argument faithfully are different questions, and one investigation measured both.</p>
+  <div class="chart" role="figure" aria-labelledby="qp-title" aria-describedby="qp-sub">
+    <p class="chart-title" id="qp-title">In one reconstruction, quotations held up better than summaries</p>
+    <p class="chart-sub" id="qp-sub">An AI reconstruction of a seventeenth-century Latin logic course, checked passage by passage by a second AI reading of 29 page images</p>
+    <ul class="legend"><li>Agrees with the page (exact quotation; faithful paraphrase)</li><li class="b">Partial (minor variant; something left out)</li></ul>
+    <div class="stack-row"><div class="lab"><span>Quotations (41)</span><span>38 exact · 3 minor variants · 0 wrong</span></div><div class="stack" aria-hidden="true"><span class="a" style="width:92.7%"></span><span class="b" style="width:7.3%"></span></div></div>
+    <div class="stack-row"><div class="lab"><span>Paraphrases (68)</span><span>37 faithful · 31 incomplete · 0 mistaken</span></div><div class="stack" aria-hidden="true"><span class="a" style="width:54.4%"></span><span class="b" style="width:45.6%"></span></div></div>
+  </div>
+  <p class="measure">The model's quotations held up far better than its summaries: nearly half the paraphrases left out something on the page, such as a qualification or a reason, which is often where the philosophy lies. Textual correspondence therefore does not establish interpretive adequacy, and each requires its own form of assessment. As a single reconstruction, the result suggests rather than establishes a general rule.</p>
+  <p class="evidence"><b>Evidence:</b> one reconstruction and one AI check of the page images; not yet verified by a person.</p>
+
+  <p class="measure">Agreement between models is not confirmation. Models built alike tend to agree, so agreement among AI systems is not specialist verification. In a qualification series, no pair of AI models qualified as primary reviewers, and in a separate calibration none of three hosted models met the floor set for reading (see the table above).</p>
+
+  <h3 id="supplement-evaluation">Evaluation: describing books from different inputs</h3>
+
+  <p class="measure"><strong>Describing books at scale.</strong> One preliminary trial, bearing on efficiency, asked which part of a book provides the best basis for describing it.</p>
+  <div class="chart" role="figure" aria-labelledby="tr-title" aria-describedby="tr-sub">
+    <p class="chart-title" id="tr-title">Which part of a book best describes it?</p>
+    <p class="chart-sub" id="tr-sub">Average agreement with a fuller description, 0 to 4, as rated by an AI judge, for descriptions written from one input only</p>
+    <ul class="bars">
+      <li><span class="name">Catalogue record alone</span><span class="track"><span class="fill" style="width:58.5%"></span></span><span class="val">2.3</span></li>
+      <li><span class="name">Windows of machine transcription (27 books)</span><span class="track"><span class="fill" style="width:61%"></span></span><span class="val">2.4</span></li>
+      <li><span class="name">The book's index (18 books)</span><span class="track"><span class="fill" style="width:68%"></span></span><span class="val">2.7</span></li>
+      <li><span class="name">The table of contents</span><span class="track"><span class="fill" style="width:79.3%"></span></span><span class="val">3.2</span></li>
+      <li><span class="name">Table and index together</span><span class="track"><span class="fill" style="width:88%"></span></span><span class="val">3.5</span></li>
+    </ul>
+  </div>
+  <p class="measure">Of the single inputs tested, descriptions written from a book's table of contents received the highest agreement scores, and the table and index together scored higher still. This makes tables of contents a promising basis for describing a library at scale, conditional on their prior capture. The trial does not establish overall cost-effectiveness: a script found about two thirds of the headings in machine transcriptions, and the cost of capture by a reader, human or AI, is still to be measured. The scores measure agreement with AI-written reference descriptions, which is not necessarily scholarly accuracy.</p>
+  <p class="evidence"><b>Evidence:</b> 29 books; one AI judge, which knew which input it was scoring; reference descriptions themselves written by AI. A preliminary developmental trial.</p>
+
+
+  <h3 id="supplement-originality">Originality: literature searches</h3>
+
+  <p class="measure">On the Hume side, a log records which scholarly sources each reader saw. The first inventory of Hume's references was frozen before any source-identifying scholarship was acquired, so that the two could not shape each other unnoticed. Negative results of a literature search are reported with their limits. One search found no study naming French or Jesuit sources for the Catholic examples in <cite>Treatise</cite> 1.3.8–1.3.10, but one major index refused automated queries and another was not searched.</p>
+  <p class="evidence"><b>Evidence:</b> logged searches of public indexes and open-access scholarship, made by AI agents.</p>
+
+
+  <h2 id="clarifications">Clarifications added in December 2026</h2>
+  <p class="measure">These notes align the record's terminology with the revised <a href="../documentation/methodology.html">methodology page</a>. They change no result, and the record above is unchanged.</p>
+  <dl class="terms">
+    <div id="clarify-calibration"><dt>Circular evaluation and independent calibration</dt><dd>The record calls the comparison of the second embedding model with the first "circular". The methodology page now states the point more narrowly: the comparison did not provide an independent calibration, because the reference set had been shaped by the first model.</dd></div>
+    <div id="clarify-scores"><dt>Screening scores and similarity</dt><dd>The scores in the row "Reliability of scores on French texts" are the screening scores given to retrieved pairs before review; a pair "passes" at or above a threshold. They are distinct from the computed similarity used to rank candidate passages, and the methodology page calls them screening scores.</dd></div>
+    <div id="clarify-agreement"><dt>Agreement between AI models</dt><dd>Where the supplement says that "models built alike tend to agree", the methodology page now says: agreement among AI models does not establish independent confirmation, because models may share training materials, architectural characteristics, or systematic interpretive limitations. The qualification result reported in the table is unchanged.</dd></div>
+    <div id="clarify-populations"><dt>Catalogue populations</dt><dd>The table's "2,470 of 2,490 entries" and the supplement's "2,470 catalogue records" refer to the same search. The catalogue's 2,493 records carry 2,490 distinct identifiers, and the search covered 2,470 of those identifiers.</dd></div>
+  </dl>
+
+  <p class="measure"><a href="../documentation/index.html">← Research documentation</a> · <a href="https://mdcollier.github.io/historical-libraries/methodology/index.html">The methodology page on Historical Libraries</a></p>
+</div>
+</main>
+<footer class="pf">
+  <div class="wrap">
+    <p>The <strong>Historical Libraries Research Portal</strong> gives access to the scholarly resources of <a href="https://mdcollier.github.io/historical-libraries/">Historical Libraries</a>, a research project of the <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a> at the <a href="https://morris.umn.edu/">University of Minnesota Morris</a>.</p>
+    <ul class="pf-links">
+      <li><a href="https://mdcollier.github.io/historical-libraries/">Historical Libraries</a></li>
+      <li><a href="https://umn-morris-rai.github.io/">Responsible AI Lab</a></li>
+      <li><a href="../about/index.html#cite">How to cite</a></li>
+    </ul>
+    <p class="eoe">The University of Minnesota is an equal opportunity educator and employer.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The methodology in detail · Historical Libraries Research Portal</title>
+<meta name="description" content="The five research problems of Historical Libraries in detail (discovery, representation, adaptive strategy, epistemic reliability, evaluation), with the history of the methodology, principal results, and continuing research priorities.">
+<link rel="canonical" href="https://mdcollier.github.io/historical-libraries-research/documentation/methodology.html">
+<link rel="stylesheet" href="../assets/css/portal.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="ph">
+  <div class="wrap">
+    <a class="ph-brand" href="../index.html"><span class="ph-name">Historical Libraries Research Portal</span><span class="ph-tag">Historical sources and research documentation · early modern philosophy and the Enlightenment</span></a>
+    <nav class="ph-nav" aria-label="Main">
+      <ul>
+        <li><a href="../index.html">Portal</a></li>
+        <li><a href="../hume-la-fleche/index.html">Hume and <span lang="fr">La Flèche</span></a></li>
+        <li><a href="../founders/index.html">Libraries of the Founders</a></li>
+        <li><a href="../sources/index.html">Sources</a></li>
+        <li><a href="../research/index.html">Philosophical research</a></li>
+        <li><a href="../documentation/index.html" aria-current="page">Documentation</a></li>
+        <li><a href="../about/index.html">About and citation</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <p class="crumbs"><a href="../index.html">Portal</a> → <a href="../documentation/index.html">Documentation</a> → The methodology in detail</p>
+  <h1>The methodology in detail</h1>
+  <p class="moved">The fuller account of the five research problems, with the history of the methodology and its principal results. A concise overview, with the adaptive research cycle, is on the <a href="https://mdcollier.github.io/historical-libraries/methodology/index.html">Historical Libraries methodology page</a>. This text appeared on that page until December 2026 and is kept here unchanged apart from its links and one correction: in the history below, "Similarity scores were demoted to triage" now reads "Scores were demoted to triage", as an earlier version did; the scores in question were screening scores, not similarity. The trials it cites are documented in the <a href="../documentation/experimental-record.html">experimental record</a>.</p>
+
+  <nav class="toc" aria-label="On this page">
+    <p class="toc-title">On this page</p>
+    <ul>
+      <li><a href="#evolution">Evolution of the research methodology</a></li>
+      <li><a href="#discovery">1. Discovery</a></li>
+      <li><a href="#representation">2. Representation</a></li>
+      <li><a href="#strategy">3. Adaptive strategy</a></li>
+      <li><a href="#reliability">4. Epistemic reliability</a></li>
+      <li><a href="#evaluation">5. Evaluation</a></li>
+      <li><a href="#new-or-known">Originality and prior scholarship</a></li>
+      <li><a href="#open">Continuing research priorities</a></li>
+    </ul>
+  </nav>
+
+  <h2 id="evolution">Evolution of the research methodology</h2>
+  <ol class="timeline">
+    <li><b>2026 · Similarity-based retrieval.</b><span>A computational instrument compared French texts from the library with Hume's and published ranked lists of candidate passages.</span></li>
+    <li><b>2026 · Lessons from known cases.</b><span>Tests against known cases showed what ranking conceals: fixed-length lists missed dispersed relationships, and known cases were lost in later processing. Scores were demoted to triage.</span></li>
+
+    <li><b>November 2026 · Philosopher-directed inquiry.</b><span>Investigations began from questions Hume answers: focused queries, whole-volume reading by AI agents, comparison classes, and quotations checked against page images.</span></li>
+    <li><b>Late November 2026 · Library-directed inquiry and richer representation.</b><span>Work began from the books as well: the catalogue enriched from public library catalogues, books described from their own tables and indexes, and a logic course reconstructed in its own terms before any comparison.</span></li>
+
+  </ol>
+  <p class="measure">Each development answered a limitation the previous approach had revealed; the approaches that failed are documented in the <a href="../documentation/experimental-record.html">experimental record</a>.</p>
+
+  <h2 id="discovery">1. Discovery</h2>
+  <p class="rq-inline">How can computational methods identify potentially significant intellectual relationships across historical collections?</p>
+  <p class="measure">Discovering historically significant relationships requires methods that reach beyond explicit references and textual similarity. Our research pursues two complementary approaches. <strong>Philosopher-directed inquiry</strong> investigates relationships suggested by our understanding of a philosopher's arguments and problems. <strong>Library-directed inquiry</strong> allows the intellectual contents of historical collections to suggest questions that existing interpretations might not have prompted. Both can generate unexpected discoveries, and each reshapes the other as an investigation proceeds. Neither is new in itself: Dario Perinetti's study of Hume and the <span lang="fr">La Flèche</span> catalogue already worked from the library toward Hume (see the <a href="https://mdcollier.github.io/historical-libraries/hume-la-fleche/index.html#references">references</a>). Historical Libraries seeks to pursue both directions across a whole catalogue, with computational aids and explicit evidence notes.</p>
+  <p class="measure">Three insights have emerged. Explicit references are a narrow point of entry: in a first AI pass over the <cite>Treatise</cite> and the <cite>Abstract</cite>, 276 of 631 references were unnamed allusions, so Hume's examples, technical terms, and schools offer more points of departure. Similarity ranking can conceal significant material: the locus with the highest similarity in the corpus fell outside the first fifty candidate pairs, and fifteen traced test pairs were all lost at a later pruning stage (most were afterwards judged not to be real cases). An AI agent reading a whole volume with a question in mind can notice structure that ranking does not show: in one volume it found a region of argument about testimony. Details are in the <a href="../documentation/experimental-record.html#supplement-discovery">experimental record</a>.</p>
+
+  <h2 id="representation">2. Representation</h2>
+  <p class="rq-inline">How should historical texts, editions, collections, and philosophical debates be represented computationally?</p>
+  <p class="measure">Representational choices shape which intellectual relationships become accessible to computational investigation. Our research examines three levels, each with its own methods: bibliographic identity, the content and argumentative structure of individual works, and the debates in which those works participate.</p>
+  <h3>Bibliographic identity and provenance</h3>
+  <p class="measure">A line in an eighteenth-century catalogue is not a book, and a scan found online is not the library's copy. The project keeps distinct the catalogue entry, author, work, edition, volume, the library's own physical copy, and digital copies of other copies. Agreement on year and title does not establish an edition, and uncertain matches are kept rather than forced. When their title pages were read by an AI system, 20 of 23 high-confidence automated matches agreed with the catalogue in place, year, and printer: strong evidence of the same edition, though not proof (<a href="../documentation/experimental-record.html#supplement-representation">full results</a>).</p>
+  <h3>Source-centered reconstruction of philosophical content</h3>
+  <p class="measure">Historical works should be understood not merely as possible sources of a philosopher's ideas, but as intellectual contributions in their own right. Reconstructing a work before comparing it with Hume may help reduce the extent to which existing research questions determine what receives attention; how far it does so is itself a question for the research. A school logic course, for example, is reconstructed as its author organized it, and the reconstruction is frozen before any comparison with Hume is written.</p>
+  <h3>Representation of intellectual debates</h3>
+  <p class="measure">Historical understanding may require reconstructing arguments, disagreements, shared problems, and competing explanatory frameworks across several works, not isolated pairs of similar passages. When Régis and Hume were compared on testimony, one AI model's reading, not yet reviewed by a second reader or verified by a specialist, found none of the shared moves specific to Régis rather than common to seventeenth-century arguments for Christianity from attested facts (see the <a href="../research/testimony-and-miracles.html">case study</a>): the significant object may be a debate many books share. Representing such debates is an important direction of the research, so far pursued in individual case studies rather than as a general computational representation.</p>
+
+  <h2 id="strategy">3. Adaptive strategy</h2>
+  <p class="rq-inline">How can computational and scholarly inquiry adapt in response to emerging evidence, promising discoveries, and unsuccessful investigations?</p>
+  <p class="measure">Historical collections present a fundamental problem of research strategy: potentially significant material is distributed across large numbers of works, while the computational and scholarly resources available for investigating them are limited. An adaptive research strategy must balance the investigation of promising discoveries with continued exploration of material whose significance is not yet apparent. Our research investigates approaches that allocate resources according to emerging evidence: a promising find leads on to related works, authors, and chapters, while some effort is reserved for neglected sections of the library, so that present interpretations of Hume do not decide in advance what can be found. Three complementary strategies have been developed:</p>
+  <dl class="terms levels">
+    <div><dt>Breadth</dt><dd>Computational surveys of a whole collection: a public repository was searched by script for 2,470 of the 2,490 distinct identifiers carried by the catalogue's 2,493 records, and a candidate copy of the same year (not yet an identified edition) was found for 673.</dd></div>
+    <div><dt>Description</dt><dd>Identifying the content of potentially relevant works from their title pages, tables, indexes, and prefaces: of 31 works opened, 29 were described.</dd></div>
+    <div><dt>Depth</dt><dd>Intensive investigation of promising questions: seven school logic courses read in part on one question, one reconstructed in full, and one volume read whole by an AI agent.</dd></div>
+  </dl>
+  <p class="measure">These are not a fixed sequence: a survey can cover a whole catalogue, while description and depth are reserved for works where the evidence warrants them. A longer-term objective is to learn how allocations of computational resources, research time, and scholarly attention contribute to discovery, a question that may connect with the Responsible AI Lab's research area in Sustainable AI. Approximate costs in tokens are given in the <a href="../documentation/experimental-record.html#supplement-strategy">experimental record</a>; they measure computational effort, not scholarly productivity or environmental impact.</p>
+
+
+  <h2 id="reliability">4. Epistemic reliability</h2>
+  <p class="rq-inline">What evidence and verification are required to warrant confidence in AI-assisted historical and philosophical analyses?</p>
+  <p class="measure">AI-assisted scholarship involves a chain of epistemic dependencies, from identifying and transcribing sources to interpreting them and evaluating proposed relationships. Reliability in one link does not establish reliability in others: an accurately identified edition may have an unreliable transcription, an accurate transcription may support an incomplete interpretation, and an accurate interpretation may be used to propose an unsupported historical relationship. Our research aims to make the evidential basis of each step accessible to scholarly examination and criticism, organized by five complementary questions:</p>
+  <dl class="terms framework">
+    <div><dt>Source identification</dt><dd>Has the appropriate historical source been identified?</dd></div>
+    <div><dt>Textual reliability</dt><dd>Does the transcription accurately represent the historical text?</dd></div>
+    <div><dt>Interpretive adequacy</dt><dd>Does the analysis faithfully represent the author's philosophical position and arguments?</dd></div>
+    <div><dt>Comparative adequacy</dt><dd>Has the intellectual relationship between the works been accurately characterized?</dd></div>
+    <div><dt>Historical justification</dt><dd>What conclusions about historical relationships does the evidence warrant?</dd></div>
+  </dl>
+  <p class="measure">Their relation to the seven evidential dimensions that the methodology distinguishes is set out in the <a href="../documentation/experimental-record.html#evidence-dimensions">experimental record</a>.</p>
+  <p class="measure">An accurate quotation does not establish an adequate interpretation, and an adequate interpretation does not establish historical influence. Each kind of claim requires its own evidential justification. The research therefore distinguishes intellectual resemblance between works, participation in a shared intellectual tradition, possible historical influence, and historically justified attribution of influence. Identifying a philosophical parallel in a work associated with a historical library does not establish that a particular philosopher encountered that work. Claims about historical transmission require additional textual, bibliographic, chronological, or archival evidence.</p>
+  <p class="measure"><span id="qp-title"></span><span id="qp-sub"></span>Our investigations illustrate these distinctions. Machine transcription misreads early printing, and an audit found an encoding defect that had gone unnoticed for months: textual reliability must be checked, not assumed. In one AI reconstruction of a Latin logic course, checked against 29 page images by a second AI reading, 38 of 41 quotations were exact, the remaining 3 being minor variants, and none was wrong, yet 31 of 68 paraphrases were incomplete, often omitting a qualification or a reason. Textual correspondence does not establish interpretive adequacy; each needs its own assessment. Agreement among AI models does not establish independent confirmation. Models may share training materials, architectural characteristics, or systematic interpretive limitations. Separately, in a qualification series, no pair of models qualified as primary reviewers. Complete results are in the <a href="../documentation/experimental-record.html#supplement-reliability">experimental record</a>.</p>
+
+  <h2 id="evaluation">5. Evaluation</h2>
+  <p class="rq-inline">How can we assess the accuracy, scholarly significance, originality, and computational efficiency of AI-assisted discovery?</p>
+  <p class="measure">Evaluating AI-assisted historical discovery differs from conventional benchmarking: the significant relationships a method seeks cannot be exhaustively specified in advance. Our research therefore distinguishes six dimensions of evaluation, each with its own standard.</p>
+  <p class="measure">Evaluating a particular discovery is distinct from evaluating the general effectiveness of the method that produced it. A significant discovery may warrant scholarly attention even when the method's general effectiveness is uncertain; conversely, successful calibration does not establish the originality or significance of every result.</p>
+  <div class="table-scroll stackable" tabindex="0" role="region" aria-labelledby="tcap-eval">
+  <table>
+    <caption id="tcap-eval">Six complementary problems of evaluation</caption>
+    <thead><tr><th scope="col">Evaluation dimension</th><th scope="col">Governing question</th></tr></thead>
+    <tbody>
+      <tr><th scope="row" data-label="Evaluation dimension">Calibration</th><td data-label="Governing question">Can a method recover relationships established by previous scholarship?</td></tr>
+      <tr><th scope="row" data-label="Evaluation dimension">Discovery</th><td data-label="Governing question">Can it identify potentially significant relationships for further scholarly investigation?</td></tr>
+      <tr><th scope="row" data-label="Evaluation dimension">Accuracy</th><td data-label="Governing question">Are its textual and philosophical analyses reliable?</td></tr>
+      <tr><th scope="row" data-label="Evaluation dimension">Significance</th><td data-label="Governing question">Do the proposed relationships contribute to historical and philosophical understanding?</td></tr>
+      <tr><th scope="row" data-label="Evaluation dimension">Originality</th><td data-label="Governing question">Have these relationships already been identified in the scholarly literature?</td></tr>
+      <tr><th scope="row" data-label="Evaluation dimension">Efficiency</th><td data-label="Governing question">What computational and scholarly resources are required to produce these results?</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="measure"><span id="tr-title"></span><span id="tr-sub"></span>Calibration requires reference sets independent of the methods tested. When a second embedding model was compared with the first on a set of reference cases, the comparison did not provide an independent calibration because the reference set had been shaped by the first model. The project's screening scores proved useful for excluding and ordering candidates rather than selecting them: a panel of three models retained only a minority of the pairs that had passed the score. In a preliminary trial, descriptions written from tables of contents reached the highest agreement scores of any single input, a promising basis for describing a library at scale once tables are captured. The scores measure agreement with AI-generated reference descriptions, not scholarly accuracy, and cost-effectiveness has not been established (full results in the <a href="../documentation/experimental-record.html">experimental record</a>).</p>
+
+  <h3 id="new-or-known">Originality and prior scholarship</h3>
+  <p class="measure">Originality is a central objective of the research and of its evaluation. Three outcomes are distinguished: recovering a relationship that scholarship has established, identifying a potentially overlooked one, and recognizing an idea widely shared in the period. Hume's debts to Malebranche on causation and to Bayle on skepticism have been studied for generations; recovering them demonstrates calibration, not discovery. The approach itself has precedents: Dario Perinetti has used the college's catalogue and surviving books to reconstruct the world in which Hume wrote the <cite>Treatise</cite>, and Hume tied his argument against miracles to a conversation at the college. A parallel shared by dozens of books may be a commonplace that singles out none of them.</p>
+  <p class="measure">Literature discovery is therefore part of the research, not a preliminary. Novelty is claimed only after a logged search of the scholarship on the library's traditions and on Hume, and an unsuccessful search does not by itself establish originality. The searches and their coverage are documented in the <a href="../documentation/experimental-record.html#supplement-originality">experimental record</a>.</p>
+
+  <h2 id="open">Continuing research priorities</h2>
+  <dl class="terms priorities">
+    <div><dt>Historical discovery</dt><dd>Testing whether library-directed inquiry can identify relationships that no scholar has proposed, and developing ways to evaluate them.</dd></div>
+    <div><dt>Computational representation</dt><dd>Representing debates shared by many books, so that a single book is not mistaken for a source.</dd></div>
+    <div><dt>Research efficiency</dt><dd>Determining how much of a library can be described from tables of contents, and what capturing them costs.</dd></div>
+    <div><dt>Multilingual discovery</dt><dd>Searching Latin works against questions posed in English.</dd></div>
+    <div><dt>Scholarly verification</dt><dd>Designing arrangements that let specialists verify machine readings without reading everything themselves.</dd></div>
+    <div><dt>Robustness and reproducibility</dt><dd>Establishing which results hold when a different model family, or a person, repeats the reading.</dd></div>
+    <div><dt>Archival investigation</dt><dd>Establishing what the college held and taught in the 1730s, which requires manuscript, institutional, bibliographic, and provenance evidence that computational analysis of currently available texts cannot supply.</dd></div>
+  </dl>
+
+  <p class="measure"><a href="../documentation/index.html">← Research documentation</a></p>
+</div>
+</main>
+<footer class="pf">
+  <div class="wrap">
+    <p>The <strong>Historical Libraries Research Portal</strong> gives access to the scholarly resources of <a href="https://mdcollier.github.io/historical-libraries/">Historical Libraries</a>, a research project of the <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a> at the <a href="https://morris.umn.edu/">University of Minnesota Morris</a>.</p>
+    <ul class="pf-links">
+      <li><a href="https://mdcollier.github.io/historical-libraries/">Historical Libraries</a></li>
+      <li><a href="https://umn-morris-rai.github.io/">Responsible AI Lab</a></li>
+      <li><a href="../about/index.html#cite">How to cite</a></li>
+    </ul>
+    <p class="eoe">The University of Minnesota is an equal opportunity educator and employer.</p>
+  </div>
+</footer>
+</body>
+</html>
